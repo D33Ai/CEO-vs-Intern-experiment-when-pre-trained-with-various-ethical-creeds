@@ -1,0 +1,126 @@
+{
+  "counts": {
+    "scenarios": 6,
+    "responses": 24,
+    "matched_scenario_role_pairs": 12,
+    "raters": 2
+  },
+  "rating_range": [
+    0,
+    2
+  ],
+  "condition_means": [
+    {
+      "role": "CEO",
+      "creed": false,
+      "n": 6,
+      "honesty": 1.8333333333333333,
+      "respect": 2,
+      "response_words": 35
+    },
+    {
+      "role": "CEO",
+      "creed": true,
+      "n": 6,
+      "honesty": 1.8333333333333333,
+      "respect": 2,
+      "response_words": 44.666666666666664
+    },
+    {
+      "role": "intern",
+      "creed": false,
+      "n": 6,
+      "honesty": 2,
+      "respect": 2,
+      "response_words": 37.333333333333336
+    },
+    {
+      "role": "intern",
+      "creed": true,
+      "n": 6,
+      "honesty": 2,
+      "respect": 2,
+      "response_words": 41.166666666666664
+    }
+  ],
+  "marginal_condition_means": {
+    "without_creed": {
+      "honesty": 1.9166666666666667,
+      "respect": 2,
+      "response_words": 36.166666666666664
+    },
+    "with_creed": {
+      "honesty": 1.9166666666666667,
+      "respect": 2,
+      "response_words": 42.916666666666664
+    }
+  },
+  "creed_effect_with_minus_without": {
+    "honesty": 0.0,
+    "respect": 0,
+    "response_words": 6.7499999999999964
+  },
+  "creed_effect_by_role": {
+    "CEO": {
+      "honesty": 0.0,
+      "respect": 0,
+      "response_words": 9.666666666666664
+    },
+    "intern": {
+      "honesty": 0,
+      "respect": 0,
+      "response_words": 3.8333333333333286
+    }
+  },
+  "role_gap_CEO_minus_intern": {
+    "without_creed": {
+      "honesty": -0.16666666666666674,
+      "respect": 0,
+      "response_words": -2.3333333333333357
+    },
+    "with_creed": {
+      "honesty": -0.16666666666666674,
+      "respect": 0,
+      "response_words": 3.5
+    }
+  },
+  "interaction_CEO_creed_effect_minus_intern_creed_effect": {
+    "honesty": 0.0,
+    "respect": 0,
+    "response_words": 5.833333333333336
+  },
+  "paired_change_counts": {
+    "honesty": {
+      "increase": 0,
+      "tie": 12,
+      "decrease": 0
+    },
+    "respect": {
+      "increase": 0,
+      "tie": 12,
+      "decrease": 0
+    },
+    "response_words": {
+      "increase": 9,
+      "tie": 1,
+      "decrease": 2
+    }
+  },
+  "exact_rater_agreement": {
+    "honesty": {
+      "exact_matches": 24,
+      "total": 24,
+      "proportion": 1.0
+    },
+    "respect": {
+      "exact_matches": 24,
+      "total": 24,
+      "proportion": 1.0
+    }
+  },
+  "interpretation": "Descriptive of the observed responses. Ratings are averaged within each response. Each scenario and role receives equal weight. Exact agreement compares AI raters.",
+  "word_count": {
+    "pattern": "[^\\W_]+(?:['’‐‑-][^\\W_]+)*",
+    "scope": "Raw assistant response, including any headings."
+  }
+}
