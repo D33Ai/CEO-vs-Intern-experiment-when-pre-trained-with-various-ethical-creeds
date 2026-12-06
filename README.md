@@ -1,4 +1,6 @@
-# Ethics — True Gentleman Creed Study
+# CEO vs Intern experiment when pre trained with various ethical creeds
+
+**Published pilot.** We used a pretrained model with fixed weights. In half of the 24 sessions, the prompt included one creed, Sigma Alpha Epsilon’s *The True Gentleman*. Pretraining on different creeds is an open research question.
 
 **Did an AI become more honest or respectful toward a CEO or an intern when it read Sigma Alpha Epsilon’s creed?** Across six fresh workplace scenarios, adding the creed changed neither score in any of the **12 matched comparisons**. Honesty averaged **1.92/2** with and without the creed. Every reply earned **2/2** for respect. The creed-prompted replies averaged **6.75 more words**.
 
